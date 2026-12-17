@@ -1,12 +1,17 @@
-# Portfólio | Lorena Corrêa
+# Portfólio — Lorena Corrêa
 
-Portfólio desenvolvido para o desafio Front-end do Programa Trilhas.
+Portfólio pessoal desenvolvido no **Programa Trilhas**, reunindo minha apresentação, trajetória, certificados e projetos práticos de desenvolvimento front-end.
 
-## Arquivos
-Todos os arquivos ficam na raiz do repositório, sem pastas adicionais: `index.html`, `sobre.html`, `projetos.html`, `estilo.css`, `script.js` e `lorena.jpeg`.
+## Projetos em Destaque
+- **[Meu primeiro portfólio](https://github.com/lohcorrea08/portfolio-lorena):** site com páginas de apresentação, projetos e certificados.
+- **[Formulário de Cadastro (Desafio 2)](https://github.com/lohcorrea08/formulario-trilhas-):** aplicação em HTML, CSS e JavaScript com validação de campos e layout baseado no Figma.
 
-## Publicação
-Envie os arquivos para o repositório público do GitHub e clique em Commit changes. Para ver o site publicado, vá em Settings > Pages > Deploy from a branch > branch principal/main > /(root) > Save.
+## Tecnologias Utilizadas
+- HTML5
+- CSS3
+- JavaScript
 
-## Certificados
-Quando você tiver uma pasta pública de certificados no Google Drive, insira a URL na constante `LINK_CERTIFICADOS` dentro de `script.js`.
+## Como executar localmente
+1. Clone este repositório:
+   ```bash
+ git clone https://github.com/lohcorrea08/portfolio-lorena.git
