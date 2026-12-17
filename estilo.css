@@ -234,3 +234,8 @@ h1 {
     display: none;
   }
 }
+
+svg {
+  max-width: 48px;
+  max-height: 48px;
+}
