@@ -1,66 +1,93 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <meta name="description" content="Projetos de Lorena Corrêa no Programa Trilhas.">
-  <title>Meus projetos | Lorena Corrêa</title>
-  <link rel="stylesheet" href="estilo.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meus projetos — Lorena Corrêa</title>
+  <link rel="stylesheet" href="estilo.css" />
 </head>
 <body class="inner">
   <div class="site-shell">
     <header class="profile">
-      <a href="index.html" aria-label="Ir para início">
-        <img class="avatar" src="lorena.jpeg" alt="Foto de Lorena Corrêa">
-      </a>
+      <img
+        src="lorena.jpeg"
+        alt="Foto de Lorena Corrêa"
+        class="avatar"
+      />
       <h1>Lorena Corrêa</h1>
-      <p class="subtitle">Desenvolvedora Front-end no Programa Trilhas</p>
+      <p class="subtitle">Desenvolvedora Front-end no Programa Trilhas · Administração UFMA</p>
     </header>
 
     <main class="content">
-      <section class="projects" aria-labelledby="projects-title">
-        <h2 class="project-heading" id="projects-title">Meus projetos</h2>
+      <section class="projects" aria-labelledby="projetos-titulo">
+        <h2 id="projetos-titulo" class="project-heading">Meus projetos</h2>
 
         <article class="project-card">
-          <div class="project-thumb" role="img" aria-label="Ilustração de uma página web">
-            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="8" y="10" width="48" height="44" rx="4"/>
-              <path d="M8 21h48M15 16h1M22 16h1M29 16h1M27 32l-7 7 7 7M37 32l7 7-7 7"/>
+          <div class="project-thumb" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="16" rx="2" />
+              <path d="M3 9h18" />
+              <path d="m9 13-2 2 2 2" />
+              <path d="m15 13 2 2-2 2" />
             </svg>
-            <span>Portfólio Front-end</span>
+            <span>Portfólio</span>
           </div>
           <div class="project-body">
             <h2>Meu primeiro portfólio</h2>
-            <p>Site desenvolvido em HTML, CSS e JavaScript no Programa Trilhas, com páginas de apresentação, projetos e certificados.</p>
-            <a class="project-button" href="https://github.com/lohcorrea08/portfolio-lorena" target="_blank" rel="noopener noreferrer">Ver projeto no GitHub ↗</a>
+            <p>
+              Site desenvolvido em HTML, CSS e JavaScript no Programa Trilhas, com páginas de
+              apresentação, projetos e certificados.
+            </p>
+            <a
+              class="project-button"
+              href="https://github.com/lohcorrea08/portfolio-lorena"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver projeto no GitHub ↗
+            </a>
           </div>
         </article>
 
         <article class="project-card">
-          <div class="project-thumb" role="img" aria-label="Ilustração de um formulário web">
-            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="12" y="8" width="40" height="48" rx="4"/>
-              <path d="M20 20h24M20 30h24M20 40h14M40 42l4 4 8-8"/>
+          <div class="project-thumb" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" />
+              <rect x="9" y="3" width="6" height="4" rx="1" />
+              <path d="m9 14 2 2 4-4" />
             </svg>
-            <span>Desafio 2 · Trilhas</span>
+            <span>Desafio 2</span>
           </div>
           <div class="project-body">
             <h2>Formulário de Cadastro</h2>
-            <p>Aplicação desenvolvida como Desafio 2 do Programa Trilhas em HTML, CSS e JavaScript, com validação de campos e layout responsivo baseado no Figma.</p>
-            <a class="project-button" href="https://github.com/lohcorrea08/formulario-trilhas-" target="_blank" rel="noopener noreferrer">Ver projeto no GitHub ↗</a>
+            <p>
+              Aplicação desenvolvida como Desafio 2 do Programa Trilhas em HTML, CSS e JavaScript,
+              com validação de campos e layout responsivo baseado no Figma.
+            </p>
+            <a
+              class="project-button"
+              href="https://github.com/lohcorrea08/formulario-trilhas-"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver projeto no GitHub ↗
+            </a>
           </div>
         </article>
-      </section>
 
-      <nav class="secondary-nav" aria-label="Mais páginas">
-        <a class="action" href="index.html">Início</a>
-        <a class="action" href="sobre.html">Sobre mim</a>
-        <a class="action" data-certificados href="#">Veja meus certificados</a>
-      </nav>
+        <nav class="secondary-nav" aria-label="Outras páginas">
+          <a class="action" href="index.html">Início</a>
+          <a class="action" href="sobre.html">Sobre mim</a>
+          <a class="action" href="certificados.html">Certificados</a>
+        </nav>
+      </section>
     </main>
 
-    <footer class="footer">Lorena Corrêa · Programa Trilhas</footer>
+    <footer class="footer">
+      Lorena Corrêa · Portfólio
+    </footer>
   </div>
+
   <script src="script.js"></script>
 </body>
 </html>
