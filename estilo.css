@@ -42,10 +42,11 @@ button {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   width: 100%;
   max-width: 960px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 24px;
 }
 
 .profile {
@@ -53,21 +54,25 @@ button {
   flex-direction: column;
   align-items: center;
   text-align: center;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
 .home .profile {
-  padding-top: clamp(36px, 9vh, 80px);
-  padding-bottom: 32px;
+  padding-top: 12px;
+  padding-bottom: 12px;
 }
 
 .inner .profile {
-  padding-top: 32px;
-  padding-bottom: 16px;
+  padding-top: 12px;
+  padding-bottom: 12px;
 }
 
 .avatar {
-  width: 132px;
-  height: 132px;
+  display: block;
+  width: 128px;
+  height: 128px;
   max-width: 100%;
   aspect-ratio: 1 / 1;
   border-radius: 50%;
@@ -75,40 +80,42 @@ button {
   object-position: center top;
   border: 3px solid var(--accent);
   box-shadow: var(--shadow);
-  margin-bottom: 18px;
+  margin: 0 auto 18px;
 }
 
 .inner .avatar {
-  width: 96px;
-  height: 96px;
+  width: 100px;
+  height: 100px;
 }
 
 .greeting {
   margin: 0 0 6px;
   font-size: 15px;
+  line-height: 1.5;
   color: var(--muted);
 }
 
 h1 {
   margin: 0;
-  font-size: clamp(28px, 5vw, 42px);
+  font-size: clamp(28px, 4.5vw, 40px);
   font-weight: 800;
   letter-spacing: -0.02em;
+  line-height: 1.2;
 }
 
 .subtitle {
   margin: 8px 0 0;
-  font-size: 15px;
+  font-size: 14px;
+  font-weight: 500;
   color: var(--muted);
 }
 
 .actions {
+  width: min(100%, 420px);
   display: flex;
   flex-direction: column;
   gap: 14px;
-  width: 100%;
-  max-width: 460px;
-  margin: 28px auto 0;
+  margin: 26px auto 14px;
 }
 
 .action {
@@ -116,12 +123,14 @@ h1 {
   align-items: center;
   justify-content: center;
   width: 100%;
-  padding: 15px 22px;
-  border-radius: 12px;
+  min-height: 48px;
+  padding: 12px 20px;
+  border-radius: 10px;
   background: var(--surface);
   border: 1px solid var(--outline);
   font-weight: 600;
-  font-size: 15px;
+  font-size: 14px;
+  cursor: pointer;
   transition: background 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
 }
 
@@ -133,19 +142,20 @@ h1 {
 }
 
 .social {
+  margin: 22px auto 0;
   display: flex;
+  align-items: center;
   justify-content: center;
-  gap: 16px;
-  margin-top: 26px;
+  gap: 18px;
 }
 
 .social a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 46px;
-  height: 46px;
-  border-radius: 12px;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
   border: 1px solid var(--outline);
   background: var(--surface);
   color: var(--text);
@@ -164,17 +174,18 @@ h1 {
 }
 
 .content {
-  width: 100%;
-  max-width: 780px;
+  width: min(920px, 100%);
   margin: 0 auto;
-  padding: 16px 0 32px;
-  flex: 1;
+  padding: 20px 0 32px;
+  flex: 0 1 auto;
 }
 
 .about {
+  max-width: 800px;
+  margin: 12px auto 0;
   display: grid;
   grid-template-columns: 1fr 220px;
-  gap: 24px;
+  gap: 32px;
   align-items: center;
 }
 
@@ -184,7 +195,7 @@ h1 {
   border-radius: 16px;
   padding: 24px;
   box-shadow: var(--shadow);
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
 .panel h2 {
@@ -202,18 +213,26 @@ h1 {
   margin-bottom: 0;
 }
 
+.about-decoration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .about-decoration img {
   width: 100%;
+  max-width: 200px;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  border-radius: 16px;
-  border: 1px solid var(--outline);
+  object-position: center top;
+  border-radius: 50%;
+  border: 3px solid var(--outline);
   box-shadow: var(--shadow);
 }
 
 .projects {
-  max-width: 680px;
-  margin: 12px auto 0;
+  max-width: 660px;
+  margin: 10px auto 0;
 }
 
 .project-heading {
@@ -301,12 +320,13 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 24px;
+  margin: 24px auto 0;
   justify-content: center;
 }
 
 .secondary-nav .action {
-  flex: 1 1 180px;
+  flex: 1 1 160px;
+  max-width: 220px;
   min-height: 42px;
   font-size: 13px;
 }
@@ -321,18 +341,16 @@ h1 {
 }
 
 .footer {
-  margin-top: auto;
-  padding: 24px 0 28px;
+  padding: 16px 0 24px;
   text-align: center;
-  font-size: 13px;
+  font-size: 12px;
   color: var(--muted);
+  opacity: 0.8;
 }
 
 svg {
   max-width: 48px;
   max-height: 48px;
-  width: auto;
-  height: auto;
 }
 
 .visually-hidden {
@@ -348,8 +366,27 @@ svg {
 }
 
 @media (max-width: 680px) {
+  .site-shell {
+    justify-content: flex-start;
+    padding: 20px;
+  }
+
+  .home .profile {
+    padding-top: 48px;
+  }
+
+  .inner .profile {
+    padding-top: 24px;
+  }
+
+  .avatar {
+    width: 112px;
+    height: 112px;
+  }
+
   .about {
     grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .about-decoration {
